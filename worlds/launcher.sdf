@@ -48,27 +48,39 @@
     <model name="launcher">
       <static>true</static>
       <link name="launcher_link">
-        <pose>0 0 0.5 0 -0.785398 0</pose>
+        <pose>0 0 0.50 0 -0.436332 0</pose>
 
         <collision name="plate_collision">
           <geometry>
             <box>
-              <size>0.75 0.30 0.05</size>
+              <size>0.75 0.09 0.05</size>
             </box>
           </geometry>
 
           <surface>
             <friction>
               <ode>
-                <mu>0.5</mu>
-                <mu2>0.5</mu2>
+                <mu>0.8</mu>
+                <mu2>0.8</mu2>
               </ode>
             </friction>
           </surface>
         </collision>
+        <visual name="plate_visual">
+          <geometry>
+            <box>
+              <size>0.75 0.09 0.05</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.3 0.3 0.3 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+          </material>
+        </visual>
       </link>
     </model>
     <model name="target_0">
+      <pose>150 0 50 0 0 0</pose>
       <include>
         <uri>model://x500</uri>
         <!-- target_0 is teleported externally by gz_target_teleport at
