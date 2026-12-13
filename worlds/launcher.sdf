@@ -82,11 +82,7 @@
     <model name="target_0">
       <pose>150 0 50 0 0 0</pose>
       <include>
-        <uri>model://x500</uri>
-        <!-- target_0 is teleported externally by gz_target_teleport at
-             update_rate_hz (30 Hz default), well below the 250 Hz physics
-             rate above; without this, gravity free-falls the dynamic x500
-             body between corrections and it visibly jitters/snaps back. -->
+        <uri>model://x500_target</uri>
         <static>true</static>
         <scale>4 4 4</scale>
       </include>
